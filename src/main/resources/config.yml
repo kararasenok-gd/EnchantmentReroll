@@ -1,0 +1,10 @@
+# Hi. This is EnchantmentReroll's config.
+# After making changes, don't forget to run /enchantreroll reload
+
+# How many levels to subtract from a player for 1 reroll
+# Default: 2
+cost: 2
+
+# How many times can a player reroll enchantments per in-game day?
+# Default: 3
+limitPerDay: 3
